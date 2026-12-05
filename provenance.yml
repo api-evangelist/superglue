@@ -32,6 +32,9 @@ artifacts:
   heartbeat/2026-11-20.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-27.yml:
+    method: unknown
+    evidence: no authorship recorded
   hosts/superglue-hosts.yml:
     method: derived
     evidence: declared in the artifact
@@ -39,8 +42,8 @@ artifacts:
     method: generated
     evidence: carries an API Evangelist house phrase
   integrations/superglue-integration-edges.yml:
-    method: unknown
-    evidence: no authorship recorded
+    method: searched
+    evidence: declared in the artifact
   json-ld/superglue-context.jsonld:
     method: unknown
     evidence: no authorship recorded
@@ -65,7 +68,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-13T214628.yml:
+  kin/checks-2026-11-28T064118.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-10-23T190305.yml:
@@ -90,6 +93,12 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-13T214628.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-21T055149.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-28T064118.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   llms/superglue-llms-provenance.yml:
